@@ -6,6 +6,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
 from sklearn.ensemble import RandomForestClassifier
 import gradio as gr
+import os
 
 # ======================
 # 1) LOAD & PREPARE DATA
@@ -302,5 +303,7 @@ with gr.Blocks() as demo:
                 uti_type, sample_type, organism, complicated_uti, uncomplicated_uti],
         outputs=output
     )
-
-demo.launch()
+    
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 7860))
+    demo.launch(server_name="0.0.0.0", server_port=port)
