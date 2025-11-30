@@ -1,0 +1,15 @@
+S/no.,OP /IP NO,AGE,GENDER,DEPARTMENT,CHIEF COMPLAINTS,COMORBIDITIES,RISK FACTORS,TYPE OF UTI,TYPE OF SAMPLE,TYPE OF ORGANISM,RESISTANCE,SENSITIVE,ANTIBIOTICS Rx,CATEGORY,DOSE,ROA,NO OF DAYS PRESCRIBED,DIAGNOSIS,COMPLICATED UTI,UNCOMPLICATED UTI,HIGH_END_ABX,HAS_DM,HAS_HTN,HAS_CKD,HAS_CATH,POST_MENOPAUSE,PREGNANCY,TYPE_OF_ORG_SIMPLE
+1.0,24046356.0,67.0,F,NEPHROLOGY,HEMATURIA & BURNING SENSATION,NO,Post menopause & immunosupression,PYRLONEPHRITIS,URINE,Klebsiella pneumoniae,AMOXYCLAV,AMIKACIN,amikacin,AMINOGLYCODISE,500MG,IV,5.0,,YES,NO,1,0,0,0,0,1,0,Klebsiella
+2.0,24045966.0,53.0,M,NEPHROLOGY,C/O anasarca,HTN,immunosupression,pyelonephritis,urine,Escherichia Coli,Amoxyclav,NItrofurantoin,Meropenem,Carbapenem,500mg,IV,4.0,,YES,NO,1,0,1,0,0,0,0,Escherichia
+3.0,24042656.0,45.0,F,NEPHROLOGY,C/O  pain in abdomen-more on Rt side,"DM,HTN",DM and HTN,Cystitis,Urine,no bacterial growth,NO,NO,Meropenem,Carbapenem,2gm,IV,3.0,,YES,NO,1,1,1,0,0,0,0,no
+7.0,24045421.0,64.0,M,UROLOGY,Fever,DM,DM,pyelonephritis,Urine,Escherichia Coli,Amoxyclav,,Cefotoxime,Cephalosprin,,,,,,,0,1,0,0,0,0,0,Escherichia
+9.0,24048548.0,71.0,F,NEPHROLOGY,"Anasarca,constipation",DM,DM,pyelonephritis,Urine,Escherichia Coli,piperacillin-tazobactum,Cefpodoxime,Doxycyclin,Tetracyclin,200mg,oral,3.0,,YES,NO,0,1,0,0,0,0,0,Escherichia
+13.0,24556368.0,72.0,M,UROLOGY,"Loin pain,Burning Micturation",No,Immunosuppression,Cystitis,Urine,E.coli,Amoxyclav,Ceftazidine,Ceftrixone,Betalactum,200mg,oral,3.0,,YES,NO,0,0,0,0,0,0,0,E.coli
+15.0,24046323.0,1.0,M,PEDIATRICS,"Rt loin pain,Fever,Vomitings",Nil,Age,Pyelonephritis,Urine,E.coli,Cefixime,Amoxyclav-clavulanate,Amoxyclav-clavulanate,Betalactum,3.5ml,oral,4.0,,NO,YES,0,0,0,0,0,0,0,E.coli
+16.0,24043929.0,74.0,M,UROLOGY,"Rt loin pain,radiating to groin",Nil,"Age,Immunosuppression",,,,Amoxyclav,Cefperazone-sulbactum,Meropenem,Carbapenem,1gm,IV,3.0,,YES,NO,1,0,0,0,0,0,0,
+19.0,24045985.0,60.0,M,General surgery,Wound at Rt great toe,DM,DM,Cystitis,Nil,Nil,Nil,Nil,Meropenem,Carbapenem,1gm,IV,2.0,,,,1,1,0,0,0,0,0,Nil
+21.0,24046987.0,55.0,M,UROLOGY,Loin pain radiating to groin,Nil,Renal calculi,Cystitis,Nil,Nil,Nil,Nil,Piperacillin-Tazobactum,Betalactum,4.5gm,IV,3.0,,YES,NO,0,0,0,0,0,0,0,Nil
+22.0,24043631.0,62.0,M,GENERAL MEDICINE,"Fever with chills,Burning Micturation,",Epilepsy,HTN,pyelonephritis,Nil,Nil,Nil,Nil,Piperacillin-Tazobactum,Betalactum,2.25gm,IV,3.0,,YES,NO,0,0,0,0,0,0,0,Nil
+23.0,24554759.0,51.0,F,UROLOGY,Loin pain associated with vomiting,DM,Renal Calculi,Pyelonephritis,Nil,Nil,Nil,Nil,Cefpodoxime,Cephalosporin,1gm,IV,3.0,,YES,NO,0,1,0,0,0,0,0,Nil
+26.0,24047448.0,71.0,F,NEUROLOGY,Fever with chills&rigors,,HTN,Cystitis,Urine,Escherichia coli,Amoxyclav,Amikacin,Cefperaxone-sulbactum,Cephalosporin,1.5gm,IV,3.0,,YES,NO,0,0,0,0,0,0,0,Escherichia
+29.0,24047450.0,29.0,F,NEPHROLOGY,B/L loin pain,Nil,Immunosuppression,Cystitis,Nil,Nil,Nil,Nil,Ceftriaxone,Cephalosporin,200mg,oral,2.0,,YES,NO,0,0,0,0,0,0,0,Nil
